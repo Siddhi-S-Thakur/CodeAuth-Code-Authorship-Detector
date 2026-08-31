@@ -523,15 +523,15 @@ The frontend directory will be populated as frontend development progresses.
 
 ## Phase 4 — Frontend
 
-* [ ] React + Vite application
-* [ ] Code editor/input
-* [ ] Analyze button
-* [ ] Overall authorship result
-* [ ] AI/Human percentages
-* [ ] Confidence display
-* [ ] Evidence display
-* [ ] Chunk-level results
-* [ ] Backend integration
+* [x] React + Vite application
+* [x] Code editor/input
+* [x] Analyze button
+* [x] Overall authorship result
+* [x] AI/Human percentages
+* [x] Confidence display
+* [x] Evidence display
+* [x] Chunk-level results
+* [x] Backend integration
 
 ## Phase 5 — Deployment & Finalization
 

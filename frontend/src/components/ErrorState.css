@@ -1,0 +1,73 @@
+.error-state-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 40px auto;
+  display: flex;
+  justify-content: center;
+}
+
+.error-card {
+  width: 100%;
+  padding: 40px 32px;
+  text-align: center;
+  border-radius: var(--radius-lg);
+  border-top: 3px solid var(--error);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6);
+}
+
+.error-icon-box {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 180, 171, 0.1);
+  border: 1px solid rgba(255, 180, 171, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.error-icon {
+  font-size: 32px;
+  color: var(--error);
+}
+
+.error-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--error);
+}
+
+.error-message {
+  font-size: 13px;
+  color: var(--on-surface);
+  background: rgba(14, 14, 16, 0.7);
+  padding: 10px 16px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--outline-variant);
+  max-width: 100%;
+  word-break: break-word;
+}
+
+.error-hint {
+  font-size: 13px;
+  color: var(--on-surface-variant);
+  line-height: 1.5;
+}
+
+.hint-code {
+  color: var(--primary);
+  font-family: var(--font-mono);
+  background: rgba(79, 219, 200, 0.1);
+  padding: 2px 6px;
+  border-radius: var(--radius-xs);
+}
+
+.btn-retry {
+  margin-top: 8px;
+  font-weight: 600;
+}

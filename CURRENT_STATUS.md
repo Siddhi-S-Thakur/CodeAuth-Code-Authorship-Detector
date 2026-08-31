@@ -41,10 +41,13 @@ Last documented state: backend inference and FastAPI API implemented and success
 - [x] Chunk-level prediction
 - [x] Mixed-authorship aggregation
 
+## Completed
+
+- [x] Final frontend
+- [x] Backend/API prototype
+
 ## Not yet completed
 
-- [ ] Final frontend
-- [x] Backend/API prototype
 - [ ] Deployment
 - [ ] Real-user feedback/testing
 - [ ] Final UI presentation
